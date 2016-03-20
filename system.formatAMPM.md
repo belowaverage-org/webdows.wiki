@@ -1,4 +1,3 @@
-# system.formatAMPM
 ###Details
 Returns a sting containing the time formatted to 00:00AM/PM
 
