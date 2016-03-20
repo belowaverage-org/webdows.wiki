@@ -5,49 +5,49 @@
 ## 'system' Object
 * **[[formatAMPM|system.formatAMPM]]** method
 * **is** property
-    * **mobile** method
-* **guid** method
-* **loader** method
-* **force_load** method
-* **file** prototype
-    * **create** method
-    * **write** method
-    * **read** method
-    * **delete** method
-    * **list** method
-    * **rename** method
+    * **[[mobile|system.is.mobile]]** method
+* **[[guid|system.guid]]** method
+* **[[loader|system.loader]]** method
+* **[[force_load|system.force_load]]** method
+* **[[file|system.file]]** prototype
+    * **[[create|system.file.create]]** method
+    * **[[write|system.file.write]]** method
+    * **[[read|system.file.read]]** method
+    * **[[delete|system.file.delete]]** method
+    * **[[list|system.file.list]]** method
+    * **[[rename|system.file.rename]]** method
 
 <br>
 ## 'explorer' Object
-* **theme** method
-* **initiate** method
+* **[[theme|explorer.theme]]** method
+* **[[initiate|explorer.initiate]]** method
 * **start** property
-    * **toggle** method
-    * **initiate** method
-    * **append** method
-    * **addRButton** method
-    * **addLButton** method
-    * **allProgramsToggle** method
-    * **allProgramsSearch** method
-* **window** prototype
-    * **body** property
-    * **callback** method
-    * **center** method
-    * **closeWith** method
-    * **close** method
-    * **controls** method
-    * **toggleMin** method
-    * **toggleMax** method
-    * **resize** method
-    * **icon** method
-    * **title** method
-    * **front** method
-* **context** prototype
-    * **id** property
-    * **jqid** property
-    * **hover** property
-    * **width** method
-    * **height** method
-    * **append** method
-    * **location** method
-    * **close** method
+    * **[[toggle|explorer.toggle]]** method
+    * **[[initiate|explorer.initiate]]** method
+    * **[[append|explorer.append]]** method
+    * **[[addRButton|explorer.addRButton]]** method
+    * **[[addLButton|explorer.addLButton]]** method
+    * **[[allProgramsToggle|explorer.allProgramsToggle]]** method
+    * **[[allProgramsSearch|explorer.allProgramsSearch]]** method
+* **[[window|explorer.window]]** prototype
+    * **[[body|explorer.window.body]]** property
+    * **[[callback|explorer.window.callback]]** method
+    * **[[center|explorer.window.center]]** method
+    * **[[closeWith|explorer.window.closeWith]]** method
+    * **[[close|explorer.window.close]]** method
+    * **[[controls|explorer.window.controls]]** method
+    * **[[toggleMin|explorer.window.toggleMin]]** method
+    * **[[toggleMax|explorer.window.toggleMax]]** method
+    * **[[resize|explorer.window.resize]]** method
+    * **[[icon|explorer.window.icon]]** method
+    * **[[title|explorer.window.title]]** method
+    * **[[front|explorer.window.front]]** method
+* **[[context|explorer.context]]** prototype
+    * **[[id|explorer.context.id]]** property
+    * **[[jqid|explorer.context.jqid]]** property
+    * **[[hover|explorer.context.hover]]** property
+    * **[[width|explorer.context.width]]** method
+    * **[[height|explorer.context.height]]** method
+    * **[[append|explorer.context.append]]** method
+    * **[[location|explorer.context.location]]** method
+    * **[[close|explorer.context.close]]** method
