@@ -1,7 +1,7 @@
 ###Details
 Returns a string containing the time formatted to 00:00AM/PM
 
-Example: 2:04AM
+Example output: 2:04AM
 
 ### Example
 
