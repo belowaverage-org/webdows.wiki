@@ -1,5 +1,7 @@
-![](https://raw.githubusercontent.com/krisdb2009/webdows/master/webdows/resources/explorer/1.png)
-
+<p align="center"><img src="https://raw.githubusercontent.com/krisdb2009/webdows/master/webdows/resources/explorer/1.png"
+<br><br>
+<b>Welcome to the Webdows Documentation Wiki!</b>
+</p>
 ## 'system' Object
 * **[[formatAMPM|system.formatAMPM]]** method
 * **is** property
