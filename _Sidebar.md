@@ -7,13 +7,6 @@
 * **[[guid|system.guid]]** method
 * **[[loader|system.loader]]** method
 * **[[force_load|system.force_load]]** method
-* **[[file|system.file]]** prototype
-    * **[[create|system.file.create]]** method
-    * **[[write|system.file.write]]** method
-    * **[[read|system.file.read]]** method
-    * **[[delete|system.file.delete]]** method
-    * **[[list|system.file.list]]** method
-    * **[[rename|system.file.rename]]** method
 
 <br>
 ## 'explorer' Object
