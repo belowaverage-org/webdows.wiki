@@ -1,13 +1,13 @@
 ### Details
-This method will load in scripts via ajax, cache them, then execute them.
+This method will load in scripts via ajax, cache them, wrap them, then execute them.
 
 ### Arguments
 
 system.loader(_string_ **Path**, _function_ **Callback**);
 
 **Path**: Path of the script to be executed.<br>
-**Callback** _Optional_: Function to be called when method is finished.
-
+**Callback** _Optional_: Function to be called when method is finished.<br>
+&nbsp;&nbsp;&nbsp;&nbsp;**"this" Keyword**: Returns true if loaded successful without errors. False if not.
 
 ### Example
 ```javascript
@@ -19,12 +19,14 @@ console.log('I have been loaded, and cached.')
 var path = '/folder/script.js';
 
 system.loader(path, function() {
-    console.log('Done');
+    if(this) {
+        console.log('I have loaded successfully.');
+    }
 });
 
 
 /* Console Log
 I have been loaded, and cached.
-Done
+I have loaded successfully.
 */
 ```
