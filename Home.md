@@ -23,9 +23,9 @@
     * **[[allProgramsToggle|explorer.allProgramsToggle]]** method
     * **[[allProgramsSearch|explorer.allProgramsSearch]]** method
 * **[[window|explorer.window]]** prototype
-    * **[[body|explorer.window.body]]** property
     * **[[id|explorer.window.id]]** property
     * **[[jq|explorer.window.jq]]** property
+    * **[[body|explorer.window.body]]** property
     * **[[callback|explorer.window.callback]]** method
     * **[[center|explorer.window.center]]** method
     * **[[closeWith|explorer.window.closeWith]]** method
