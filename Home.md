@@ -24,6 +24,8 @@
     * **[[allProgramsSearch|explorer.allProgramsSearch]]** method
 * **[[window|explorer.window]]** prototype
     * **[[body|explorer.window.body]]** property
+    * **[[body|explorer.window.id]]** property
+    * **[[body|explorer.window.jq]]** property
     * **[[callback|explorer.window.callback]]** method
     * **[[center|explorer.window.center]]** method
     * **[[closeWith|explorer.window.closeWith]]** method
@@ -37,7 +39,7 @@
     * **[[front|explorer.window.front]]** method
 * **[[context|explorer.context]]** prototype
     * **[[id|explorer.context.id]]** property
-    * **[[jqid|explorer.context.jqid]]** property
+    * **[[jqid|explorer.context.jq]]** property
     * **[[hover|explorer.context.hover]]** property
     * **[[width|explorer.context.width]]** method
     * **[[height|explorer.context.height]]** method
