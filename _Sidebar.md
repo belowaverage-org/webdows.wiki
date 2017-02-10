@@ -1,4 +1,6 @@
 <p align="center"><a href="Home"><img src="https://raw.githubusercontent.com/krisdb2009/webdows/master/webdows/resources/explorer/1.png"/></a>
+<br><br>
+<b>Welcome to the Webdows Documentation Wiki!</b>
 </p>
 ## 'system' Object
 * **[[formatAMPM|system.formatAMPM]]** method
@@ -21,6 +23,8 @@
     * **[[allProgramsToggle|explorer.allProgramsToggle]]** method
     * **[[allProgramsSearch|explorer.allProgramsSearch]]** method
 * **[[window|explorer.window]]** prototype
+    * **[[id|explorer.window.id]]** property
+    * **[[jq|explorer.window.jq]]** property
     * **[[body|explorer.window.body]]** property
     * **[[callback|explorer.window.callback]]** method
     * **[[center|explorer.window.center]]** method
@@ -35,7 +39,7 @@
     * **[[front|explorer.window.front]]** method
 * **[[context|explorer.context]]** prototype
     * **[[id|explorer.context.id]]** property
-    * **[[jqid|explorer.context.jqid]]** property
+    * **[[jq|explorer.context.jq]]** property
     * **[[hover|explorer.context.hover]]** property
     * **[[width|explorer.context.width]]** method
     * **[[height|explorer.context.height]]** method
