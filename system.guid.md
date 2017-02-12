@@ -6,5 +6,5 @@ Returns a **string** of a randomly generated UID.
 ```javascript
 var UID = system.guid();
 
-UID //982600e6-98cb-9ee0-2643-e8247f569d17
+UID //WKGUID9d20df505b9f22906e7e5db8a129d6f2
 ```
