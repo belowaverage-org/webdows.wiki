@@ -1,7 +1,9 @@
 ### Details
-This method will load place a \<script> tag with the selected path in the document header momentarily to allow the browser to load in the required script. This method does not provide a callback since it is synchronous.
+This method will place a \<script> tag with the selected path in the document header momentarily to allow the browser to load in the required script. This method does not provide a callback since it is synchronous.
 
 Only use this method if **system.loader()** causes compatibility issues.
+
+_Synchronous XMLHttpRequest on the main thread is deprecated because of its detrimental effects to the end user's experience._
 
 ### Arguments
 
