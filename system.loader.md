@@ -9,10 +9,16 @@ system.loader(_string_ **Path**, _function_ **Callback**);
 **Callback** _Optional_: Function to be called when method is finished.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;**"this" Keyword**: Returns true if loaded successful without errors. False if not.
 
+### Injected 'script' object.
+
+system.loader() will inject an object into the loaded script.
+
+* **script.path**: Will equal the given path to the loaded script.
+
 ### Example
 ```javascript
 /* /folder/script.js Contents
-console.log('I have been loaded, and cached.')
+console.log('I have been loaded, and cached. My path is: '+script.path)
 */
 
 
@@ -26,7 +32,7 @@ system.loader(path, function() {
 
 
 /* Console Log
-I have been loaded, and cached.
+I have been loaded, and cached. My path is: /folder/script.js
 I have loaded successfully.
 */
 ```
