@@ -7,7 +7,7 @@ system.loader(_string_ **Path**, _function_ **Callback**);
 
 **Path**: Path of the script to be executed.<br>
 **Callback** _Optional_: Function to be called when method is finished.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;**"this" Keyword**: Returns true if loaded successful without errors. False if not.
+&nbsp;&nbsp;&nbsp;&nbsp;**this** _keyword_: Returns true if loaded successful without errors. False if not.
 
 ### Injected 'script' object.
 
