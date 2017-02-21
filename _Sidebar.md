@@ -6,7 +6,7 @@
 * **[[force_load|system.force_loa()d]]** method
 * **is** object
     * **[[mobile|system.is.mobile()]]** method
-* **[[registry|system.registry()]]** object
+* **registry** object
     * **[[set|system.registry.set()]]** method
     * **[[get|system.registry.get()]]** method
     * **[[clear|system.registry.clear()]]** method
