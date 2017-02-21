@@ -3,7 +3,7 @@
 * **[[formatAMPM|system.formatAMPM()]]** method
 * **[[guid|system.guid()]]** method
 * **[[loader|system.loader()]]** method
-* **[[force_load|system.force_loa()d]]** method
+* **[[force_load|system.force_load()]]** method
 * **is** object
     * **[[mobile|system.is.mobile()]]** method
 * **registry** object
