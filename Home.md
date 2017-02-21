@@ -7,9 +7,9 @@
 * **[[guid|system.guid()]]** method
 * **[[loader|system.loader()]]** method
 * **[[force_load|system.force_load()]]** method
-* **is** object
+* **[[is|system.is]]** object
     * **[[mobile|system.is.mobile()]]** method
-* **registry** object
+* **[[registry|system.registry]]** object
     * **[[set|system.registry.set()]]** method
     * **[[get|system.registry.get()]]** method
     * **[[clear|system.registry.clear()]]** method
@@ -18,7 +18,7 @@
 ## 'explorer' Object
 * **[[theme|explorer.theme()]]** method
 * **[[initiate|explorer.initiate()]]** method
-* **start** object
+* **[[start|explorer.start]]** object
     * **[[toggle|explorer.start.toggle()]]** method
     * **[[initiate|explorer.start.initiate()]]** method
     * **[[append|explorer.start.append()]]** method
