@@ -3,7 +3,7 @@ This method will create the necessary HTML structure and JavaScript event listen
 
 This method does take any arguments.
 
-This method will trigger all _initiate_ methods that are children to the _explorer_ object, including [[explorer.start.initiate()|explorer.start.initiate()]].
+This method will trigger all _initiate_ methods that are children to the [[explorer|explorer]] object, including [[explorer.start.initiate()|explorer.start.initiate()]].
 ### Example
 
 ```javascript
