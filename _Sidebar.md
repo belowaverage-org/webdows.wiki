@@ -1,4 +1,4 @@
-## 'system' Object
+## [[system|system]] Object
 * **[[files|system.files]]** property
 * **[[formatAMPM|system.formatAMPM()]]** method
 * **[[guid|system.guid()]]** method
@@ -12,7 +12,7 @@
     * **[[clear|system.registry.clear()]]** method
 
 <br>
-## 'explorer' Object
+## [[explorer|explorer]] Object
 * **[[theme|explorer.theme()]]** method
 * **[[initiate|explorer.initiate()]]** method
 * **[[start|explorer.start]]** object
