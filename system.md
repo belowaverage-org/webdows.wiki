@@ -1,5 +1,5 @@
 ###Details
-The **system** _object_ is loaded at startup first and contains methods that are effect system components.
+The **system** _object_ is loaded at startup first and contains methods that are affect system components.
 
 ###Contents
 
