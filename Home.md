@@ -11,7 +11,6 @@
 * **[[registry|system.registry]]** object
     * **[[set|system.registry.set()]]** method
     * **[[get|system.registry.get()]]** method
-    * ~~**[[clear|system.registry.clear()]]** method~~
 
 <br>
 ## [[explorer|explorer]] Object
