@@ -6,7 +6,6 @@
 * **[[formatAMPM|system.formatAMPM()]]** method
 * **[[guid|system.guid()]]** method
 * **[[loader|system.loader()]]** method
-* ~~**[[force_load|system.force_load()]]** method~~
 * **[[is|system.is]]** object
     * **[[mobile|system.is.mobile()]]** method
 * **[[registry|system.registry]]** object
