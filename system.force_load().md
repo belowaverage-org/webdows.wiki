@@ -1,3 +1,4 @@
+#This method no longer exists commits after [[c6529ac|https://github.com/belowaverage-org/webdows/commit/c6529ac09dab08df421270dd9f1191c024597953]]
 ### Details
 This method will place a \<script> tag with the selected path in the document header momentarily to allow the browser to load in the required script. This method does not provide a callback since it is synchronous.
 
