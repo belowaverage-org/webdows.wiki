@@ -8,7 +8,7 @@ This object does not contain file contents. Only names of files and directories.
 The [wfs.json](../blob/master/webdows/config/wfs.json) file must be re-generated after any file scheme change.
 To regenerate [wfs.json](../blob/master/webdows/config/wfs.json), Please use a script similar to [wfs.php](../blob/master/WFS.php)
 
-###Example
+### Example
 
 ```javascript
 var explorerFolder = system.files.webdows.resources.explorer;
