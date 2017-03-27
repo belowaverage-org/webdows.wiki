@@ -1,7 +1,8 @@
-###Details
+### Details
+
 The **system** _object_ is loaded at startup first and contains methods that affect system components.
 
-###Contents
+### Contents
 
 * **[[files|system.files]]** property
 * **[[formatAMPM|system.formatAMPM()]]** method
