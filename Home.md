@@ -1,6 +1,7 @@
 <p align="center"><a href="Home"><img src="https://raw.githubusercontent.com/krisdb2009/webdows/master/webdows/resources/explorer/1.png"/></a>
 <h2 align="center">Webdows Documentation Wiki</h2>
 </p>
+
 ## [[system|system]] Object
 * **[[files|system.files]]** property
 * **[[formatAMPM|system.formatAMPM()]]** method
@@ -12,7 +13,6 @@
     * **[[set|system.registry.set()]]** method
     * **[[get|system.registry.get()]]** method
 
-<br>
 ## [[explorer|explorer]] Object
 * **[[theme|explorer.theme()]]** method
 * **[[initiate|explorer.initiate()]]** method
