@@ -1,4 +1,4 @@
-###Details
+### Details
 Returns a **string** of a randomly generated UID (Unique ID).
 
 This string will always start with **WKGUID** to allow the UID to be used in element IDs.<br>
