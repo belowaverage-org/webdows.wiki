@@ -1,4 +1,4 @@
-###Details
+### Details
 Returns a **string** containing the time formatted to 00:00AM/PM
 
 Example output: 2:04AM
