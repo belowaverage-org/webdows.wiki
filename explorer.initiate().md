@@ -1,4 +1,4 @@
-###Details
+### Details
 This method will create the necessary HTML structure and JavaScript event listeners.
 
 This method does take any arguments.
