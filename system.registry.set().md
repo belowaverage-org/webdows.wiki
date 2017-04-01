@@ -1,7 +1,7 @@
 ### Details
-This method will set an object or string into a specified registry location.
+This method will set an **object** or **string** into a specified registry location.
 
-This method does not return anything.
+_This method does not return anything._
 
 ### Arguments
 
