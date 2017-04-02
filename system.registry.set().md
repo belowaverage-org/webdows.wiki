@@ -4,10 +4,12 @@ This method will set _mixed_ data into a specified registry location.
 
 ### Arguments
 
-system.registry.set(_string_ **keyPath**, _mixed_ **data**);
+system.registry.set(_string_ **keyPath**, [_mixed_ **data**]);
 
 **keyPath**: The key path / filter used to specify a registry location.<br>
 **data**: A string / Integer / Object that is being stored.<br>
+
+_If the data argument is missing, the given keyPath will be erased_
 
 ### Examples
 
