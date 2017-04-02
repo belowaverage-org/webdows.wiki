@@ -3,10 +3,10 @@ This method will load in scripts via ajax, cache them, wrap them, then execute t
 
 ### Arguments
 
-system.loader(_string_ **Path**, _function_ **Callback**);
+system.loader(_string_ **path**, [_function_ **callBack**]);
 
-**Path**: Path of the script to be executed.<br>
-**Callback** _Optional_: Function to be called when method is finished.<br>
+**path**: Path of the script to be executed.<br>
+**callBack**: Function to be called when method is finished.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;**this** _keyword_: Returns true if loaded successful without errors. False if not.
 
 ### Injected 'script' object.
