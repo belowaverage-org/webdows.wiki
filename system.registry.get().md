@@ -11,12 +11,6 @@ _mixed_ = system.registry.set(_string_ **keyPath**);
 ### Examples
 
 ```javascript
-//Setting a string
-system.registry.set('HKEY_LOCAL_WEBDOWS/explorer/theme', 'webdows');
-
-```
-
-```javascript
 //Setting an object
 var object = {
     this: {
@@ -25,7 +19,27 @@ var object = {
     },
     that: 'nice'
 }
-
+//Placing object in registry
 system.registry.set('HKEY_LOCAL_DEMONSTRATION', object);
 
-```
+//Getting object back from registry
+var data        = system.registry.get('HKEY_LOCAL_DEMONSTRATION');
+var dataFilter  = system.registry.get('HKEY_LOCAL_DEMONSTRATION/this');
+var dataFilter2 = system.registry.get('HKEY_LOCAL_DEMONSTRATION/this/is');
+
+/*
+data == {
+    this: {
+         that: 'awsome',
+           is: 'Cool'
+    },
+    that: 'nice'
+}
+
+dataFilter == {
+    that: 'awsome',
+      is: 'Cool'
+}
+
+dataFilter2 == 'Cool'
+*/
