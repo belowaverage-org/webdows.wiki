@@ -1,14 +1,13 @@
 ### Details
-This method will set an **object** or **string** into a specified registry location.
+This method will set _mixed_ data into a specified registry location.
 
-_This method does not return anything._
 
 ### Arguments
 
-system.registry.set(_string_ **KeyPath**, _String/Int/Object_ **Data**);
+system.registry.set(_string_ **keyPath**, _mixed_ **data**);
 
-**KeyPath**: The key path / filter used to specify a registry location.<br>
-**Data**: A string / Integer / Object that is being stored.<br>
+**keyPath**: The key path / filter used to specify a registry location.<br>
+**data**: A string / Integer / Object that is being stored.<br>
 
 ### Examples
 
