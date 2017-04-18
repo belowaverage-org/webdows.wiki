@@ -3,58 +3,58 @@
 </p>
 
 ## [[system|system]] Object
-* **[[bootLoader|system.bootLoader]]** object
-    * **[[current|system.bootLoader.current]]** property
-    * **[[loadList|system.bootLoader.loadList]]** property
-    * **[[loaded|system.bootLoader.loaded]]** property
-    * **[[total|system.bootLoader.total]]** property
-* **[[error|system.error]]** method
-* **[[files|system.files]]** property
-* **[[formatAMPM|system.formatAMPM()]]** method
-* **[[guid|system.guid()]]** method
-* **[[is|system.is]]** object
-    * **[[mobile|system.is.mobile()]]** method
-* **[[loader|system.loader()]]** method
-* **[[registry|system.registry]]** object
-    * **[[get|system.registry.get()]]** method
-    * **[[set|system.registry.set()]]** method
+* **[[bootLoader|system.bootLoader]]** Object
+    * **[[current|system.bootLoader.current]]** Property
+    * **[[loadList|system.bootLoader.loadList]]** Property
+    * **[[loaded|system.bootLoader.loaded]]** Property
+    * **[[total|system.bootLoader.total]]** Property
+* **[[error|system.error]]** Method
+* **[[files|system.files]]** Property
+* **[[formatAMPM|system.formatAMPM()]]** Method
+* **[[guid|system.guid()]]** Method
+* **[[is|system.is]]** Object
+    * **[[mobile|system.is.mobile()]]** Method
+* **[[loader|system.loader()]]** Method
+* **[[registry|system.registry]]** Object
+    * **[[get|system.registry.get()]]** Method
+    * **[[set|system.registry.set()]]** Method
 
 ## [[explorer|explorer]] Object
-* **[[context|explorer.context()]]** class method
-    * **[[append|explorer.context().append()]]** method
-    * **[[close|explorer.context().close()]]** method
-    * **[[height|explorer.context().height()]]** method
-    * **[[height|explorer.context().hover]]** property
-    * **[[id|explorer.context().id]]** property
-    * **[[jq|explorer.context().jq]]** property
-    * **[[location|explorer.context().location()]]** method
-    * **[[width|explorer.context().width()]]** method
-* **[[drag|explorer.drag()]]** method
-* **[[file_explorer|explorer.file_explorer()]]** method
-* **[[initiate|explorer.initiate()]]** method
-* **[[start|explorer.start]]** object
-    * **[[addLButton|explorer.start.addLButton()]]** method
-    * **[[addRButton|explorer.start.addRButton()]]** method
-    * **[[allProgramsSearch|explorer.start.allProgramsSearch()]]** method
-    * **[[allProgramsToggle|explorer.start.allProgramsToggle()]]** method
-    * **[[append|explorer.start.append()]]** method
-    * **[[initiate|explorer.start.initiate()]]** method
-    * **[[toggle|explorer.start.toggle()]]** method
-* **[[theme|explorer.theme()]]** method
-* **[[window|explorer.window()]]** class method
-    * **[[body|explorer.window().body]]** property
-    * **[[callback|explorer.window().callback()]]** method
-    * **[[center|explorer.window().center()]]** method
-    * **[[close|explorer.window().close()]]** method
-    * **[[closeWith|explorer.window().closeWith()]]** method
-    * **[[controls|explorer.window().controls()]]** method
-    * **[[controlsArr|explorer.window().controlsArr]]** property
-    * **[[front|explorer.window().front()]]** method
-    * **[[icon|explorer.window().icon()]]** method
-    * **[[id|explorer.window().id]]** property
-    * **[[jq|explorer.window().jq]]** property
-    * **[[menuBar|explorer.window().menuBar()]]** method
-    * **[[resize|explorer.window().resize()]]** method
-    * **[[title|explorer.window().title()]]** method
-    * **[[toggleMax|explorer.window().toggleMax()]]** method
-    * **[[toggleMin|explorer.window().toggleMin()]]** method
+* **[[context|explorer.context()]]** Class
+    * **[[append|explorer.context().append()]]** Method
+    * **[[close|explorer.context().close()]]** Method
+    * **[[height|explorer.context().height()]]** Method
+    * **[[height|explorer.context().hover]]** Property
+    * **[[id|explorer.context().id]]** Property
+    * **[[jq|explorer.context().jq]]** Property
+    * **[[location|explorer.context().location()]]** Method
+    * **[[width|explorer.context().width()]]** Method
+* **[[drag|explorer.drag()]]** Method
+* **[[file_explorer|explorer.file_explorer()]]** Method
+* **[[initiate|explorer.initiate()]]** Method
+* **[[start|explorer.start]]** Object
+    * **[[addLButton|explorer.start.addLButton()]]** Method
+    * **[[addRButton|explorer.start.addRButton()]]** Method
+    * **[[allProgramsSearch|explorer.start.allProgramsSearch()]]** Method
+    * **[[allProgramsToggle|explorer.start.allProgramsToggle()]]** Method
+    * **[[append|explorer.start.append()]]** Method
+    * **[[initiate|explorer.start.initiate()]]** Method
+    * **[[toggle|explorer.start.toggle()]]** Method
+* **[[theme|explorer.theme()]]** Method
+* **[[window|explorer.window()]]** Class
+    * **[[body|explorer.window().body]]** Property
+    * **[[callback|explorer.window().callback()]]** Method
+    * **[[center|explorer.window().center()]]** Method
+    * **[[close|explorer.window().close()]]** Method
+    * **[[closeWith|explorer.window().closeWith()]]** Method
+    * **[[controls|explorer.window().controls()]]** Method
+    * **[[controlsArr|explorer.window().controlsArr]]** Property
+    * **[[front|explorer.window().front()]]** Method
+    * **[[icon|explorer.window().icon()]]** Method
+    * **[[id|explorer.window().id]]** Property
+    * **[[jq|explorer.window().jq]]** Property
+    * **[[menuBar|explorer.window().menuBar()]]** Method
+    * **[[resize|explorer.window().resize()]]** Method
+    * **[[title|explorer.window().title()]]** Method
+    * **[[toggleMax|explorer.window().toggleMax()]]** Method
+    * **[[toggleMin|explorer.window().toggleMin()]]** Method
