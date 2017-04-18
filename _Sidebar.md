@@ -1,5 +1,4 @@
-<br>
-<p align="center"><a href="Home"><img width="100" height="100" src="https://raw.githubusercontent.com/krisdb2009/webdows-docs/master/images/blg.PNG"/></a>
+<br><p align="center"><a href="Home"><img width="150" height="150" src="https://raw.githubusercontent.com/krisdb2009/webdows-docs/master/images/blg.PNG"/></a>
 <h2 align="center">Webdows Documentation Wiki</h2>
 </p>
 
