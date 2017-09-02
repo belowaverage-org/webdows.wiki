@@ -14,4 +14,4 @@ console.log(service.count++);
 ```
 The code will output as shown:
 
-![](https://raw.githubusercontent.com/krisdb2009/webdows-docs/master/images/chromeServiceTestjs.PNG)
+![](https://raw.githubusercontent.com/krisdb2009/webdows-docs/master/images/chromeeServiceTestjs.PNG)
