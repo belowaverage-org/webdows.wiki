@@ -20,20 +20,12 @@
     * **[[get|system.registry.get()]]** Method
     * **[[set|system.registry.set()]]** Method
 * **[[service|system.service]]** Class
-    * **[[autoStart|system.service.autoStart]]** Property
-    * **[[id|system.servic.id]]** Property
-    * **[[interval|system.service.interval]]** Property
-    * **[[intervalID|system.service.intervalID]]** Property
-    * **[[path|system.service.path]]** Property
+    * **[[autoStart|system.service.autoStart()]]** Method
+    * **[[id|system.service.id()]]** Method
+    * **[[interval|system.service.interval()]]** Method
+    * **[[path|system.service.path()]]** Method
     * **[[registerService|system.service.registerService()]]** Method
-    * **[[restartService|system.service.restartService()]]** Method
-    * **[[setAutoStart|system.service.setAutoStart()]]** Method
-    * **[[setID|system.service.setID()]]** Method
-    * **[[setInterval|system.service.setInterval()]]** Method
-    * **[[setPath|system.service.setPath()]]** Method
-    * **[[startService|system.service.startService()]]** Method
-    * **[[started|system.service.started]]** Property
-    * **[[stopService|system.service.stopService()]]** Method
+    * **[[run|system.service.run()]]** Method
     * **[[unregisterService|system.service.unregisterService()]]** Method
     * **[[updateRegistry|system.service.updateRegistry()]]** Method
 * **[[services|system.services]]** Object
