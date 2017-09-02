@@ -19,7 +19,7 @@
 * **[[registry|system.registry]]** Object
     * **[[get|system.registry.get()]]** Method
     * **[[set|system.registry.set()]]** Method
-* **[[service|system.service]]** Class
+* **[[service|system.service()]]** Class
     * **[[autoStart|system.service.autoStart()]]** Method
     * **[[id|system.service.id()]]** Method
     * **[[interval|system.service.interval()]]** Method
