@@ -15,3 +15,5 @@ console.log(service.count++);
 The code will output as shown:
 
 ![](https://raw.githubusercontent.com/krisdb2009/webdows-docs/master/images/chromeeServiceTestjs.PNG)
+
+Services are also useful since they are registered in the registry. So next time Webdows starts, the service will be created under the same ID, interval, and path.
