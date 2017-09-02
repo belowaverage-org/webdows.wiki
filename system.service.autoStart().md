@@ -1,5 +1,5 @@
 ### Details
-This method will set the service's autostart key in the registry. And make it so that this service will start next time Webdows is ran.
+This method will set the service's autostart key in the registry. And will make it so that this service will start next time Webdows is ran.
 
 This method returns the previous _object_ if an argument is given.
 
