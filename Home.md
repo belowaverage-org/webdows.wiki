@@ -8,7 +8,7 @@
     * **[[loadList|system.bootLoader.loadList]]** Property
     * **[[loaded|system.bootLoader.loaded]]** Property
     * **[[total|system.bootLoader.total]]** Property
-* **[[error|system.error]]** Method
+* **[[error|system.error()]]** Method
 * **[[files|system.files]]** Property
 * **[[formatAMPM|system.formatAMPM()]]** Method
 * **[[guid|system.guid()]]** Method
