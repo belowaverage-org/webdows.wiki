@@ -69,3 +69,4 @@
     * **[[title|explorer.window().title()]]** Method
     * **[[toggleMax|explorer.window().toggleMax()]]** Method
     * **[[toggleMin|explorer.window().toggleMin()]]** Method
+* **[[windows|explorer.windows]]** Object
