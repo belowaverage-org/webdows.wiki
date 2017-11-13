@@ -51,12 +51,19 @@
     * **[[append|explorer.start.append()]]** Method
     * **[[initiate|explorer.start.initiate()]]** Method
     * **[[toggle|explorer.start.toggle()]]** Method
+* **[[tabset|explorer.tabset()]]** Class
+    * **[[jq|explorer.tabset().jq]]** Property
+    * **[[tabs|explorer.tabset().tabs]]** Property
+    * **[[newTab|explorer.tabset().newTab()]]** Method
+        * **[[title|explorer.tabset().newTab().title()]]** Method
+        * **[[remove|explorer.tabset().newTab().remove()]]** Method
+        * **[[open|explorer.tabset().newTab().open()]]** Method
+    * **[[body|explorer.tabset().body]]** Property
 * **[[theme|explorer.theme()]]** Method
 * **[[window|explorer.window()]]** Class
     * **[[body|explorer.window().body]]** Property
     * **[[callback|explorer.window().callback()]]** Method
     * **[[center|explorer.window().center()]]** Method
-    * **[[close|explorer.window().close()]]** Method
     * **[[closeWith|explorer.window().closeWith()]]** Method
     * **[[controls|explorer.window().controls()]]** Method
     * **[[controlsArr|explorer.window().controlsArr]]** Property
