@@ -37,7 +37,7 @@
     * **[[height|explorer.context().height()]]** Method
     * **[[height|explorer.context().hover]]** Property
     * **[[id|explorer.context().id]]** Property
-    * **[[jq|explorer.context().jq]]** Property
+    * **[[jq|explorer.context().jq]]** jQuery
     * **[[location|explorer.context().location()]]** Method
     * **[[width|explorer.context().width()]]** Method
 * **[[drag|explorer.drag()]]** Method
@@ -52,16 +52,28 @@
     * **[[initiate|explorer.start.initiate()]]** Method
     * **[[toggle|explorer.start.toggle()]]** Method
 * **[[tabset|explorer.tabset()]]** Class
-    * **[[jq|explorer.tabset().jq]]** Property
+    * **[[jq|explorer.tabset().jq]]** jQuery
+    * **[[tab|explorer.tabset().tab()]]** Class
+        * **[[body|explorer.tabset().body]]** jQuery
+        * **[[disable|explorer.tabset().disable()]]** Method
+        * **[[enable|explorer.tabset().enable()]]** Method
+        * **[[icon|explorer.tabset().icon()]]** Method
+        * **[[id|explorer.tabset().id]]** Property
+        * **[[is|explorer.tabset().is]]** Object
+            * **[[disabled|explorer.tabset().is.disabled]]** Property
+            * **[[open|explorer.tabset().is.open]]** Property
+            * **[[removed|explorer.tabset().is.removed]]** Property
+        * **[[open|explorer.tabset().open()]]** Method
+        * **[[properties|explorer.tabset().properties]]** Object
+            * **[[icon|explorer.tabset().properties.icon]]** Property
+            * **[[title|explorer.tabset().properties.title]]** Property
+        * **[[remove|explorer.tabset().remove()]]** Method
+        * **[[tab|explorer.tabset().tab]]** jQuery
+        * **[[title|explorer.tabset().title()]]** Method
     * **[[tabs|explorer.tabset().tabs]]** Property
-    * **[[newTab|explorer.tabset().newTab()]]** Method
-        * **[[title|explorer.tabset().newTab().title()]]** Method
-        * **[[remove|explorer.tabset().newTab().remove()]]** Method
-        * **[[open|explorer.tabset().newTab().open()]]** Method
-    * **[[body|explorer.tabset().body]]** Property
 * **[[theme|explorer.theme()]]** Method
 * **[[window|explorer.window()]]** Class
-    * **[[body|explorer.window().body]]** Property
+    * **[[body|explorer.window().body]]** jQuery
     * **[[callback|explorer.window().callback()]]** Method
     * **[[center|explorer.window().center()]]** Method
     * **[[closeWith|explorer.window().closeWith()]]** Method
@@ -70,7 +82,7 @@
     * **[[front|explorer.window().front()]]** Method
     * **[[icon|explorer.window().icon()]]** Method
     * **[[id|explorer.window().id]]** Property
-    * **[[jq|explorer.window().jq]]** Property
+    * **[[jq|explorer.window().jq]]** jQuery
     * **[[menuBar|explorer.window().menuBar()]]** Method
     * **[[resize|explorer.window().resize()]]** Method
     * **[[title|explorer.window().title()]]** Method
