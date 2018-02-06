@@ -82,8 +82,19 @@
     * **[[front|explorer.window().front()]]** Method
     * **[[icon|explorer.window().icon()]]** Method
     * **[[id|explorer.window().id]]** Property
+    * **[[is|explorer.window().is]]** Object
+        * **[[closed|explorer.window().is.closed]]** Property
+        * **[[maximized|explorer.window().is.maximized]]** Property
+        * **[[minimized|explorer.window().is.minimized]]** Property
     * **[[jq|explorer.window().jq]]** jQuery
     * **[[menuBar|explorer.window().menuBar()]]** Method
+    * **[[on|explorer.window().on]]** Object
+        * **[[close|explorer.window().on.close]]** Callback
+        * **[[toggleMax|explorer.window().on.toggleMax]]** Callback
+        * **[[toggleMin|explorer.window().on.toggleMin]]** Callback
+    * **[[properties|explorer.window().properties]]** Object
+        * **[[icon|explorer.window().properties.icon]]** Property
+        * **[[title|explorer.window().properties.title]]** Property
     * **[[resize|explorer.window().resize()]]** Method
     * **[[title|explorer.window().title()]]** Method
     * **[[toggleMax|explorer.window().toggleMax()]]** Method
