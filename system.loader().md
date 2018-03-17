@@ -13,12 +13,13 @@ system.loader(_string_ **path**, [_function_ **callBack**]);
 
 system.loader() will inject an object into the loaded script.
 
-* **script.path**: Will equal the given path to the loaded script.
+* **loader.path**: Will equal the given path to the loaded script.
+* **loader.folder**: Will equal the folder the loaded script is in.
 
 ### Example
 ```javascript
 /* /folder/script.js Contents
-console.log('I have been loaded, and cached. My path is: '+script.path)
+console.log('I have been loaded, and cached. My path is: '+loader.path)
 */
 
 
