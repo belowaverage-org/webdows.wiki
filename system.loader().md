@@ -9,7 +9,7 @@ system.loader(_string_ **path**, [_function_ **callBack**]);
 **callBack** (Optional): Function to be called when method is finished.<br>
 &nbsp;&nbsp;&nbsp;&nbsp;**this** _keyword_: Returns true if loaded successful without errors. False if not.
 
-### Injected 'script' object.
+### Injected 'loader' object.
 
 system.loader() will inject an object into the loaded script.
 
